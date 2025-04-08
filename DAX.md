@@ -1,0 +1,1 @@
+FacttablesHaveRecords = INT ( NOT ISEMPTY ( facttable ) )
